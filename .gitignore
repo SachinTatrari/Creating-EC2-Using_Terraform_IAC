@@ -1,0 +1,4 @@
+/devops-key.pem
+/*.tfstate
+/*.tfstate.backup
+/*.lock.hcl
